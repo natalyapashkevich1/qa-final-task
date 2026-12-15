@@ -1,0 +1,24 @@
+{
+  "name": "qa-final-task",
+  "version": "1.0.0",
+  "description": "Repository for final QA testing tasks.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/natalyapashkevich1/qa-final-task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/natalyapashkevich1/qa-final-task/issues"
+  },
+  "homepage": "https://github.com/natalyapashkevich1/qa-final-task#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.3"
+  }
+}
